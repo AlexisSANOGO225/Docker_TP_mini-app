@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestion de tâches</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <h1>Gestion de tâches (Chocolaterie)</h1>
+
+    <!-- Ajouter une tâche -->
+    <input type="text" id="task-input" placeholder="Nouvelle tâche">
+    <button onclick="addTask()">Ajouter</button>
+
+    <hr>
+
+    <!-- Charger les tâches -->
+    <button id="toggle-btn" onclick="toggleTasks()">Afficher la liste</button>
+
+    <ul id="task-list" style="display: none;"></ul>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
